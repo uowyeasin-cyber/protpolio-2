@@ -1,7 +1,24 @@
 {
   "redirects": [
-    { "source": "/storefront-pro", "destination": "/ecommerce-studio/", "permanent": true },
-    { "source": "/storefront-pro/", "destination": "/ecommerce-studio/", "permanent": true },
-    { "source": "/downloads/storefront-pro.zip", "destination": "/downloads/ecommerce-studio.zip", "permanent": true }
+    {
+      "source": "/easy-life",
+      "destination": "https://github.com/uowyeasin-cyber/super-note/releases/latest/download/easy-life-beta.apk",
+      "permanent": false
+    },
+    {
+      "source": "/storefront-pro",
+      "destination": "/ecommerce-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/storefront-pro/",
+      "destination": "/ecommerce-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/downloads/storefront-pro.zip",
+      "destination": "/downloads/ecommerce-studio.zip",
+      "permanent": true
+    }
   ]
 }
