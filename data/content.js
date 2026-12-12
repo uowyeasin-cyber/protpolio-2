@@ -197,7 +197,7 @@ const TOOLS = [["Re","React","Web & mobile UI","#61DAFB","#20232A"],["Nx","Next.
 
 // Education rows: [dates, title, detail, score, optional [link label, url]].
 const EDU = [
-  ["Jan 2026 – Dec 2028","Bachelor of Engineering, Computer Science","University of Wollongong Malaysia · UOW High Achievers Scholarship (30% tuition fee waiver) · Computer Science Club, competitions and hackathons.","UOW",["See awards & credentials","#awards"]],
+  ["Jan 2026 – Dec 2028","Computer Science","University of Wollongong Malaysia · UOW High Achievers Scholarship · Computer Science Club, competitions and hackathons.","UOW",["See awards & credentials","#awards"]],
   ["May 2024 – Dec 2025","Honours, English Language and Literature","Tongi Govt College.",""],
   ["May 2024 – Dec 2025","Fazil","Tamirul Millat Kamil Madrasah.",""],
   ["Mar 2022 – Sep 2023","Intermediate (HSC), Science","Tamirul Millat Kamil Madrasah. Where I learned leadership.","5.00"],
@@ -207,8 +207,8 @@ const EDU = [
 
 // Work history rows: same shape as EDU.
 const EXP = [
-  ["Oct 2026 – now","Application Developer & Founder · Averroes AI","Self-employed, remote. Building AI-powered tools, automation for businesses and customer service, and software for real-world problems. Flagship project: Amalnama.","",["Install Amalnama","https://uowyeasin-cyber.github.io/AmalnamaForever"]],
-  ["May – Jul 2026","Barista · swich caffe","Part-time at Sunway Pyramid, Selangor. Prepared espresso, cappuccino, latte, specialty coffees, mocktails, tea and juices; served cakes and gelato; handled orders, stock checks and customer requests; kept high standards of hygiene and presentation during busy hours.",""],
+  ["Oct 2026 – now","Application Developer & Founder · Averroes Solutions","I build websites, online stores, mobile apps and AI tools for businesses. My agency also offers UI/UX design, SEO, branding, restaurant menus, social media design and video editing.","",["Visit Averroes Solutions","https://averroessolutions.vercel.app/"]],
+  ["May – Jul 2026","Barista · Swich Caffe","Part-time at Sunway Pyramid, Selangor. Prepared espresso, cappuccino, latte, specialty coffees, mocktails, tea and juices; served cakes and gelato; handled orders, stock checks and customer requests; kept high standards of hygiene and presentation during busy hours.",""],
   ["Mar 2023 – Mar 2025","Small Business Owner · Hidayah Shop BD","Dhaka, on-site. Started during COVID-19 and restarted after HSC. Ran the online store, its marketing and business strategy.",""],
   ["Feb 2023 – Nov 2025","Founder · Hidayah United Foundation","A non-profit organisation in Bangladesh for social services and charity work.","",["Visit website","https://sites.google.com/view/hidayah-united-foundation/home"]],
   ["Jan 2017 – Sep 2025","Founder · Hidayah Blood Bank","A donor network that connected patients with nearby blood donors across Bangladesh, run remotely.",""],
@@ -223,20 +223,20 @@ const SKILLS = [
   ["Software development","C++, Java, Python, JavaScript and MySQL. Focus on software development, cybersecurity, data science and AI."],
   ["UI/UX & web","Figma, WordPress, HTML and CSS. App screens, landing pages and full-stack prototypes."],
   ["Communication","Clear briefs and fast revisions with clients in different countries. IELTS 6+."],
-  ["Leadership","Founding and running Averroes AI, Hidayah Blood Bank, Hidayah United Foundation and Hidayah Shop BD."],
+  ["Leadership","Founding and running Averroes Solutions, Hidayah Blood Bank, Hidayah United Foundation and Hidayah Shop BD."],
 ];
 
 // Software projects (Code page and the Apps / Websites / Games / Systems sections of Work).
 const DEV = [
-  {n:"Amalnama",k:"Flagship app · Averroes AI",img:"dev-amalnama",full:"dev-amalnama",tags:["Mobile web app","AI","Offline-first","6 languages"],
+  {n:"Amalnama",k:"Flagship app · Averroes Solutions",img:"dev-amalnama",full:"dev-amalnama",tags:["Mobile web app","AI","Offline-first","6 languages"],
    p:"Your daily record of good deeds. A free, ad-free Islamic companion app with prayer times, Quran, hadith, an AI mufti, Qibla, a hifz tracker and family budgets in one place.",
    l:["Prayer times with azan, all 114 surahs of the Quran and the six authentic hadith collections","An AI mufti (Gemini through Firebase AI Logic) that answers with Quran and hadith references","WhatsApp-style chats, groups and group calls that ring through Web Push even when the app is closed","Halal finance planner, zakat calculator, hifz tracker and daily routine","Installable PWA in vanilla JavaScript with no build step; GitHub Actions run checks and refresh the video feed every 6 hours"],
    link:["Install Amalnama","https://uowyeasin-cyber.github.io/AmalnamaForever/"],gh:"AmalnamaForever"},
-  {n:"Averroes Code",k:"Desktop & mobile app · Averroes AI",img:"dev-averroes-code",full:"dev-averroes-code",tags:["C · C++ · Python · Java","JS · TS · HTML · CSS","Offline","Pyodide · WebAssembly"],
+  {n:"Averroes Code",k:"Desktop & mobile app · Averroes Solutions",img:"dev-averroes-code",full:"dev-averroes-code",tags:["C · C++ · Python · Java","JS · TS · HTML · CSS","Offline","Pyodide · WebAssembly"],
    p:"A free code editor and compiler that works fully offline on Windows, Mac and Linux, with a phone app too. It comes with 23 video courses in English, Bangla, Hindi and Arabic.",
    l:["Write and run C, C++, Python, Java, JavaScript, TypeScript, HTML and CSS without internet","Python runs in the browser through Pyodide (WebAssembly); C++ and JavaScript run in web workers","Courses from HTML to AI, cloud and DSA, plus unlimited practice problems","Live contests, medals and shareable certificates that anyone can verify"],
    link:["Download Averroes Code","https://uowyeasin-cyber.github.io/averroes-code/"],gh:"uowyeasin-cyber.github.io"},
-  {n:"Easy Life",k:"New app · Averroes AI · in development",img:"dev-easy-life",full:"dev-easy-life",tags:["Android","AI agent","Bangla + English voice","Offline reminders"],
+  {n:"Easy Life",k:"New app · Averroes Solutions · in development",img:"dev-easy-life",full:"dev-easy-life",tags:["Android","AI agent","Bangla + English voice","Offline reminders"],
    p:"Say it once, the AI does the rest. An AI life assistant that turns Bangla or English speech into notes, reminders, money records, messages and CVs, sorted into study, business, family and personal life.",
    l:["Accurate mixed Bangla-English voice notes, filed automatically into six life areas","Its own reminder engine: notification, alarm on silent or a full-screen call-style alert, offline and duplicate-free","Class mode with lecture recording, simple Bangla explanations and quizzes","Counts bKash, Nagad and bank payments from notifications across several businesses","One-tap messages, intros, emails and CVs, with AI suggestions for who to send them to"],
    link:["See plans & live demo","/easy-life/"]},
@@ -277,8 +277,8 @@ const DEV = [
 const CREDS=[
   {t:"Top Coder Malaysia 2026",iss:"Thulija Technologies (T-Academy) · Data Science Association · supported by MDEC",d:"Issued 29 Jul 2026",id:"CODE/DSA/G11/UOW/003",note:"Placed 5th at university level (UOW Malaysia, Glenmarie) and qualified for the national round.",img:"cert-topcoder"},
   {t:"Tableau Fundamentals",iss:"University of Wollongong Malaysia",d:"Issued 31 Jul 2026",id:"UOWM/04236",note:"Tableau Fundamentals Workshop, UOW Malaysia Glenmarie Campus.",img:"cert-tableau",url:"https://drive.google.com/drive/folders/1nRFZDywj4FXpEXFwWso1p4ujg_jTW9yS"},
-  {t:"Python Coder",iss:"Data Science Association",d:"Issued Jul 2026",note:"Python programming certification.",url:"https://www.linkedin.com/company/datascienceassociation/"},
-  {t:"UOW High Achievers Scholarship",iss:"University of Wollongong Malaysia",d:"Awarded 2026",tag:"30% tuition fee waiver",note:"A merit scholarship that covers 30% of my tuition fees, awarded for outstanding academic results including GPA 5.00/5.00 in both SSC and HSC."},
+  {t:"Python Coder",logo:"dsa",iss:"Data Science Association",d:"Issued Jul 2026",note:"Python programming certification.",url:"https://www.linkedin.com/company/datascienceassociation/"},
+  {t:"UOW High Achievers Scholarship",iss:"University of Wollongong Malaysia",d:"Awarded 2026",logo:"uow",note:"Awarded for academic achievement, including a GPA of 5.00 out of 5.00 in both SSC and HSC."},
 ];
 
 // Client quotes, e.g. {q:"…", n:"Name", r:"Owner, Business"}. The section stays hidden while this is empty.
@@ -338,9 +338,9 @@ const BOT=[
   {k:["project","build","built","code","app","github","campus","game","tic","next","prayer","islamic","docker","cloud","microservice","devops"],a:'My code projects include Amalnama (an Islamic companion app), Averroes Code (an offline code editor with courses), Sunnah Store (a live e-commerce site), a Campus Islamic Society website in Next.js with live prayer times, CloudEats (a food ordering app I\'m moving to Docker microservices), an unbeatable Tic Tac Toe AI and CampusEarn (a student jobs platform). Try the demos on the <a href="#code">Code</a> page.'},
   {k:["design","logo","menu","brand","graphic","video","work","portfolio"],a:'I\'ve designed full brands, menus, LED boards, social posts and videos for clients like The Halal Gyro Spot and Spring Hill Deli. Browse them on the <a href="#work">Work</a> page.'},
   {k:["resume","résumé","cv"],a:'You can open my résumé here: <a href="https://drive.google.com/file/d/1pEi4xJrkY9GgL6H_Nm5rOhIOL7Ktamwk/view?usp=drivesdk" target="_blank" rel="noopener">Résumé on Google Drive</a>.'},
-  {k:["award","achiev","top coder","certif","tableau","scholar","presenter"],a:'I\'m Top Coder Malaysia 2026 (T-Academy) and hold the UOW High Achievers Scholarship, which covers 30% of my tuition fees. I\'m also certified in Tableau Fundamentals and as a Python Coder. See <a href="#awards">Awards</a>.'},
-  {k:["educat","study","uni","university","college","uow","gpa","school","degree","ssc","hsc","ielts","porashona","পড়াশোনা"],a:'I\'m studying a Bachelor of Engineering in Computer Science at UOW Malaysia (2026 to 2028) on the High Achievers Scholarship. I scored GPA 5.00 in both SSC and HSC, and I\'m also doing Honours in English at Tongi Govt College.'},
-  {k:["experience","job","intern","barista","teach"],a:'I\'m the founder and application developer at Averroes AI. Before that I was a barista at swich caffe, ran Hidayah Shop BD, founded Hidayah Blood Bank and Hidayah United Foundation, interned at Programming Hero and Code Biruni, and trained students in IELTS.'},
+  {k:["award","achiev","top coder","certif","tableau","scholar","presenter"],a:'I\'m Top Coder Malaysia 2026 (T-Academy) and hold the UOW High Achievers Scholarship. I\'m also certified in Tableau Fundamentals and as a Python Coder. See <a href="#awards">Awards</a>.'},
+  {k:["educat","study","uni","university","college","uow","gpa","school","degree","ssc","hsc","ielts","porashona","পড়াশোনা"],a:'I\'m studying Computer Science at UOW Malaysia (2026 to 2028) on the High Achievers Scholarship. I scored GPA 5.00 in both SSC and HSC, and I\'m also doing Honours in English at Tongi Govt College.'},
+  {k:["experience","job","intern","barista","teach"],a:'I\'m the founder and application developer at Averroes Solutions. Before that I was a barista at Swich Caffe, ran Hidayah Shop BD, founded Hidayah Blood Bank and Hidayah United Foundation, interned at Programming Hero and Code Biruni, and trained students in IELTS.'},
   {k:["hidayah","blood","foundation","volunteer"],a:'I founded Hidayah Blood Bank in 2017 to connect blood donors with patients in Bangladesh, and later the Hidayah United Foundation for community work.'},
   {k:["hire","freelance","service","price","cost","package","available","work with","quote","fiverr","upwork"],a:'Yes, I\'m available for freelance projects, internships and part-time roles. See fixed-price <a href="#services">packages</a>, my <a href="#cv">one-page résumé</a>, or message me on <a href="https://wa.me/60178151865" target="_blank" rel="noopener">WhatsApp</a>.'},
   {k:["contact","email","phone","reach","whatsapp","linkedin"],a:'Email me at yeasinarafat272003@gmail.com or call +60 17 815 1865. All my links are on the <a href="#contact">Contact</a> page.'},
@@ -364,7 +364,7 @@ const SERVICE_PAGES = [
   {slug:"app-development",nav:"Apps",
    title:"App Developer · Mobile & Web App Development (Android, iOS, PWA)",
    h1:"Mobile and web apps people keep on their home screen",
-   desc:"Hire Yeasin Arafat for mobile and web app development: Android, iOS and installable web apps with logins, databases, payments, offline mode and AI features. Founder of Averroes AI.",
+   desc:"Hire Yeasin Arafat for mobile and web app development: Android, iOS and installable web apps with logins, databases, payments, offline mode and AI features. Founder of Averroes Solutions.",
    meta:"Mobile and web app development by Yeasin Arafat: Android, iOS and web apps with logins, payments, offline mode and AI features.",
    kw:"app developer, mobile app developer, web app development, PWA developer, Android app developer, iOS app, app developer Malaysia, app developer Bangladesh, Firebase developer, AI app developer, অ্যাপ তৈরি, মোবাইল অ্যাপ ডেভেলপার",
    intro:"I build apps that install on Android, iPhone and desktop from one codebase, work offline, and grow with you: accounts, dashboards, payments, notifications and AI features when you need them. My own apps, Amalnama and Averroes Code, are used daily.",
@@ -429,10 +429,10 @@ const SERVICE_PAGES = [
   {slug:"ai-automation",nav:"AI agents & automation",
    title:"AI Agents, AI Assistants & Automation for Businesses",
    h1:"AI agents and automation that run the busy work for you",
-   desc:"AI agents, AI assistants and business automation by Yeasin Arafat, founder of Averroes AI: agents that take bookings and orders, chat assistants for websites and WhatsApp, and automated workflows with Gemini and OpenAI.",
+   desc:"AI agents, AI assistants and business automation by Yeasin Arafat, founder of Averroes Solutions: agents that take bookings and orders, chat assistants for websites and WhatsApp, and automated workflows with Gemini and OpenAI.",
    meta:"AI agents, AI assistants and automation by Yeasin Arafat: agents that book, order and follow up, plus WhatsApp chatbots.",
    kw:"AI agent, AI agent developer, AI assistant, AI automation, agentic AI, AI chatbot, AI chatbot for website, WhatsApp chatbot, business automation, workflow automation, AI developer, Gemini developer, OpenAI developer, AI agent Malaysia, AI automation Bangladesh, এআই এজেন্ট, এআই অটোমেশন, এআই চ্যাটবট",
-   intro:"I'm the founder of Averroes AI. I build three kinds of AI for businesses: assistants that answer your customers day and night, agents that go further and take real actions such as booking a table, placing an order or updating your CRM, and automations that run routine work on their own. Try the live AI agent prototype below to see every step it takes.",
+   intro:"I'm the founder of Averroes Solutions. I build three kinds of AI for businesses: assistants that answer your customers day and night, agents that go further and take real actions such as booking a table, placing an order or updating your CRM, and automations that run routine work on their own. Try the live AI agent prototype below to see every step it takes.",
    points:["AI agents that use your tools: bookings, orders, payments, CRM","AI assistants for your website or WhatsApp, in English, Bangla and Malay","Answers based on your own products, prices and FAQs","Automations: replies, follow-ups, reminders and daily reports","Connects forms, Google Sheets, email, WhatsApp and your database","Safe by design: hands over to a person whenever it isn't sure"],
    work:[["AI Agent Front Desk","dev-ai-agent.webp","/demo/ai-agent.html","A live prototype: an AI agent that books tables, takes orders, tracks deliveries and runs automations."],["Amalnama AI assistant","dev-amalnama.webp","https://uowyeasin-cyber.github.io/AmalnamaForever/","An AI assistant (Gemini through Firebase) that answers with references."],["This portfolio's chatbot","dev-portfolio.webp","/","A site assistant that answers questions about services, prices and projects."]],
    pkg:"ai",
