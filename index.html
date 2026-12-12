@@ -894,10 +894,11 @@ body.cx-editing .svc .svc-more::after{display:none}
 .timeline details[open] summary::after{content:"−"}
 .timeline .more-edu{display:flex;align-items:center;justify-content:space-between;color:var(--cobalt);font-weight:600;padding:18px 24px}
 .timeline .job-note{padding:0 24px 20px 218px;margin:0}
-.timeline a.row{color:inherit;text-decoration:none}
-.timeline a.row>div{grid-column:2/-1}
+.agency-role a::after{content:"";position:absolute;inset:0}
+body.cx-editing .agency-role a::after{display:none}
+.timeline .agency-role>div{grid-column:2/-1}
 .timeline details summary.row{border:0}
-@media(max-width:640px){.timeline .job-note{padding:0 18px 18px}.timeline .more-edu{padding:16px 18px}.timeline a.row>div{grid-column:1/-1}}
+@media(max-width:640px){.timeline .job-note{padding:0 18px 18px}.timeline .more-edu{padding:16px 18px}.timeline .agency-role>div{grid-column:1/-1}}
 .cred-img.issuer{display:grid;place-items:center;background:#fff}
 .issuer svg{width:min(72%,170px)}
 .issuer img{height:auto;width:min(80%,210px)}
@@ -1407,7 +1408,7 @@ function renderProject(slug){
 function rows(list){return list.map(([a,b,c,d])=>`<div class="row"><span class="mono">${esc(a)}</span><div><h3>${esc(b)}</h3><p>${esc(c)}</p></div><span class="score">${esc(d)}</span></div>`).join("")}
 function toolsHTML(){return TOOLS.map(([a,b,c,fg,bg])=>`<div class="tool"><i style="color:${fg};background:${bg}">${(typeof brandSVG=="function"&&brandSVG(b,fg))||a}</i><div><b>${b}</b><span>${c}</span></div></div>`).join("")}
 const serviceGroups=[
-  ["Development & automation",["app-development","website-development","ai-automation","portfolio-website"]],
+  ["Development & automation",["website-development","portfolio-website","app-development","ai-automation"]],
   ["Design & search",["ui-ux-design","logo-design","seo-services"]],
   ["Print, social media & video",["menu-design","led-menu-board","social-media-design","video-editing"]]
 ];
@@ -1425,7 +1426,7 @@ $("#home-exp").innerHTML=$("#exp").innerHTML=EXP.map(([date,title,copy,score,lin
   const time=`<span class="mono">${esc(date)}</span>`;
   if(title.startsWith("Barista"))return `<details><summary class="row">${time}<strong>${esc(title)}</strong></summary><p class="job-note">${esc(copy)}</p></details>`;
   const content=`${time}<div><h3>${esc(title)}</h3><p>${esc(copy)}</p></div>`;
-  if(link && link[1]===AGENCY_URL+"/")return `<a class="row" href="${AGENCY_URL}/" target="_blank" rel="noopener">${time}<div><h3>${esc(title)}</h3><p>${esc(copy)}</p><span class="mono proof">${esc(link[0])} ↗</span></div></a>`;
+  if(link && link[1]===AGENCY_URL+"/")return `<div class="row agency-role">${time}<div><h3>${esc(title)}</h3><p>${esc(copy)}</p><a class="mono proof" href="${AGENCY_URL}/" target="_blank" rel="noopener">${esc(link[0])} ↗</a></div></div>`;
   return `<div class="row">${content}${link?`<a class="mono proof" target="_blank" rel="noopener" href="${esc(link[1])}">${esc(link[0])} ↗</a>`:`<span class="score">${esc(score)}</span>`}</div>`;
 }).join("");
 $("#home-skills").innerHTML=$("#skills").innerHTML=SKILLS.map(([a,b])=>`<div class="skill"><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join("");
