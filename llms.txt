@@ -4,6 +4,14 @@
 
 Contact: yeasinarafat272003@gmail.com · WhatsApp +60178151865
 
+## Products
+- [E-commerce Studio](https://yeasinarafatbd.vercel.app/ecommerce-studio/) — Online store design and order management
+- [Portfolio Studio](https://yeasinarafatbd.vercel.app/projects/portfolio-studio/) — Personal portfolio website with a visual editor
+- [AI Front Desk](https://yeasinarafatbd.vercel.app/projects/ai-agent-front-desk/) — Restaurant chatbot and booking demo
+- [Amalnama](https://yeasinarafatbd.vercel.app/projects/amalnama/) — Offline prayer times, Quran and hadith app
+- [Averroes Code](https://yeasinarafatbd.vercel.app/projects/averroes-code/) — Offline code editor and compiler
+- [Easy Life](https://yeasinarafatbd.vercel.app/easy-life/) — Bangla and English voice notes for Android
+
 ## Services
 - [App Developer](https://yeasinarafatbd.vercel.app/services/app-development/): Hire Yeasin Arafat for mobile and web app development: Android, iOS and installable web apps with logins, databases, payments, offline mode and AI features. Founder of Averroes AI.
 - [Website Developer in Malaysia & Bangladesh](https://yeasinarafatbd.vercel.app/services/website-development/): Hire Yeasin Arafat to design and build your business website: fast, mobile-first, SEO-ready and deployed on your own domain. Serving Malaysia, Bangladesh and clients worldwide.
