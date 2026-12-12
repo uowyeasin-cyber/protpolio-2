@@ -87,7 +87,7 @@ nav.main a[aria-current="page"]::after{transform:scaleX(1)}
 nav.main a.hire{background:var(--paper);color:var(--panel);margin-left:10px;padding:9px 16px;border-radius:var(--r);transition:background .25s}
 nav.main a.hire:hover{background:var(--cobalt);color:#fff}
 .menu-btn{display:none;background:var(--panel);border:1px solid var(--line);color:var(--paper);border-radius:var(--r);padding:8px 14px;font:500 .86rem var(--f-body);cursor:pointer}
-@media (max-width:960px){
+@media (max-width:1150px){
   .menu-btn{display:block}
   nav.main{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--panel);border-bottom:1px solid var(--line);box-shadow:var(--sh2);padding:10px max(20px,env(safe-area-inset-right,0px)) 18px max(20px,env(safe-area-inset-left,0px));display:none}
   nav.main.open{display:flex;animation:menuIn .35s var(--ease)}
@@ -833,6 +833,22 @@ footer .svc-foot{width:100%;font-size:.82rem;opacity:.85}
 .svc .svc-more::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .svc article.go:hover .svc-more span{display:inline-block;transform:translateX(3px);transition:transform .2s}
 body.cx-editing .svc .svc-more::after{display:none}
+.catalog{scroll-margin-top:76px;padding-block:clamp(24px,3vw,40px)}
+.catalog .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.catalog .cards[hidden]{display:none}
+.catalog .card{border-radius:18px;min-width:0}
+.catalog .card h3{font-size:1.24rem}
+.catalog h3 a{text-decoration:none;color:inherit}
+.product-actions,.project-filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.product-actions{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.product-actions span{margin-right:auto;display:grid}
+.product-actions small{color:var(--mute)}
+.product-actions b{font-size:1.2rem}
+.catalog .btn{padding:8px 14px;min-height:44px;font-size:.88rem;border-radius:24px}
+.project-filters{margin-bottom:20px}
+.project-filters [aria-pressed=true]{background:var(--paper);color:var(--panel)}
+@media(max-width:1100px){.catalog .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.catalog .cards{grid-template-columns:1fr}.catalog .btn{padding-inline:11px}.catalog .meta{padding:16px}.catalog .sec-head{flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -857,12 +873,13 @@ body.cx-editing .svc .svc-more::after{display:none}
     <nav class="main" id="mainNav">
       <a href="#home" data-r="home">Home</a>
       <a href="#work" data-r="work">Work</a>
-      <a href="/projects/">Live demos</a>
+      <a href="#products" data-r="products">Products</a>
+      <a href="#projects" data-r="projects">Projects</a>
       <a href="#about" data-r="about">About</a>
       <a href="#cv" data-r="cv">Résumé</a>
       <a href="#services" data-r="services">Services</a>
       <a href="#awards" data-r="awards">Awards</a>
-      <a href="#contact" data-r="contact">Contact</a>
+
       <a href="#contact" class="hire">Hire me</a>
     </nav>
   </div>
@@ -894,9 +911,95 @@ body.cx-editing .svc .svc-more::after{display:none}
     <div class="wrap"><div class="facts" id="facts"></div></div>
     <div class="marquee" aria-label="Clients and projects"><div class="track" id="marquee"></div></div>
 
-    <div class="wrap block">
-      <div class="sec-head"><div><span class="mono">Apps & websites</span><h2>Apps and websites I've built</h2></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn solid" href="/projects/">Explore projects</a><a class="btn" href="#work">See all apps & websites</a></div></div>
-      <div class="cards" id="homeDev"></div>
+    <div class="wrap block catalog" id="products">
+      <div class="sec-head"><div><span class="mono">Averroes Solutions</span><h2>Products</h2></div><a class="btn" href="https://averroessolutions.vercel.app/#shop">Visit shop ↗</a></div>
+      <div class="cards">
+        <article class="card">
+          <a class="cover" href="https://averroessolutions.vercel.app/products/ecommerce-studio"><img src="https://averroessolutions.vercel.app/img/bn-ecommerce-studio.webp" alt="E-commerce Studio" loading="lazy"></a>
+          <div class="meta"><h3><a href="https://averroessolutions.vercel.app/products/ecommerce-studio">E-commerce Studio</a></h3><p>Run a storefront with a product catalog, checkout and order management.</p>
+            <div class="product-actions"><span><small>Demo</small><b>Free</b></span>
+              <a class="btn" target="_blank" rel="noopener" href="https://sunnahstore.vercel.app/">Live demo</a><a class="btn solid" href="https://averroessolutions.vercel.app/#buy/ecommerce-studio">Buy now</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a class="cover" href="https://averroessolutions.vercel.app/products/portfolio-studio"><img src="https://averroessolutions.vercel.app/img/bn-portfolio-studio.webp" alt="Portfolio Studio" loading="lazy"></a>
+          <div class="meta"><h3><a href="https://averroessolutions.vercel.app/products/portfolio-studio">Portfolio Studio</a></h3><p>Show your projects, résumé and contact details on a personal website.</p>
+            <div class="product-actions"><span><small>Demo</small><b>Free</b></span>
+              <a class="btn" target="_blank" rel="noopener" href="https://yeasinarafatbd.vercel.app/">Live demo</a><a class="btn solid" href="https://averroessolutions.vercel.app/#buy/portfolio-studio">Buy now</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a class="cover" href="https://averroessolutions.vercel.app/products/ai-front-desk"><img src="https://averroessolutions.vercel.app/img/bn-ai-front-desk.webp" alt="AI Front Desk" loading="lazy"></a>
+          <div class="meta"><h3><a href="https://averroessolutions.vercel.app/products/ai-front-desk">AI Front Desk</a></h3><p>Answer customer questions and route requests to your team.</p>
+            <div class="product-actions"><span><small>Demo</small><b>Free</b></span>
+              <a class="btn" target="_blank" rel="noopener" href="https://yeasinarafatbd.vercel.app/demo/ai-agent.html">Live demo</a><a class="btn solid" href="https://averroessolutions.vercel.app/#buy/ai-front-desk">Buy now</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a class="cover" href="https://averroessolutions.vercel.app/products/amalnama"><img src="https://averroessolutions.vercel.app/img/bn-amalnama.webp" alt="Amalnama" loading="lazy"></a>
+          <div class="meta"><h3><a href="https://averroessolutions.vercel.app/products/amalnama">Amalnama</a></h3><p>Access prayer times, the Quran and hadith offline.</p>
+            <div class="product-actions"><span><small>App</small><b>Free</b></span>
+              <a class="btn" target="_blank" rel="noopener" href="https://uowyeasin-cyber.github.io/AmalnamaForever/">Install app</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a class="cover" href="https://averroessolutions.vercel.app/products/averroes-code"><img src="https://averroessolutions.vercel.app/img/bn-averroes-code.webp" alt="Averroes Code" loading="lazy"></a>
+          <div class="meta"><h3><a href="https://averroessolutions.vercel.app/products/averroes-code">Averroes Code</a></h3><p>Write and run code offline, then practise with guided exercises.</p>
+            <div class="product-actions"><span><small>App</small><b>Free</b></span>
+              <a class="btn" target="_blank" rel="noopener" href="https://uowyeasin-cyber.github.io/averroes-code/">Download</a><a class="btn solid" href="https://averroessolutions.vercel.app/#buy/averroes-code">Plans</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a class="cover" href="https://averroessolutions.vercel.app/products/easy-life"><img src="https://averroessolutions.vercel.app/img/dev-easy-life.webp" alt="Easy Life" loading="lazy"></a>
+          <div class="meta"><h3><a href="https://averroessolutions.vercel.app/products/easy-life">Easy Life</a></h3><p>Organise voice notes and set reminders in Bangla or English on Android.</p>
+            <div class="product-actions"><span><small>App</small><b>Free</b></span>
+              <a class="btn" target="_blank" rel="noopener" href="https://github.com/uowyeasin-cyber/super-note/releases/latest/download/easy-life-beta.apk">Android APK</a><a class="btn solid" href="https://averroessolutions.vercel.app/#buy/easy-life">Plans</a>
+            </div>
+          </div>
+        </article></div>
+    </div>
+    <div class="wrap block catalog" id="projects">
+      <div class="sec-head"><div><span class="mono">Selected work</span><h2>Projects</h2></div><a class="btn" href="/projects/">All live demos ↗</a></div>
+      <div class="project-filters" role="group" aria-label="Project category"><button type="button" class="btn" data-project-filter="apps" aria-pressed="true">Apps</button><button type="button" class="btn" data-project-filter="websites" aria-pressed="false">Websites</button><button type="button" class="btn" data-project-filter="other" aria-pressed="false">Experiments</button></div>
+      <div class="cards" data-project-group="apps" aria-label="Apps">
+        <a class="card" href="https://uowyeasin-cyber.github.io/averroes-code/"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-averroes-code.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Apps</span><h3>Averroes Code ↗</h3></div></a>
+        <a class="card" href="https://uowyeasin-cyber.github.io/AmalnamaForever/"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-amalnama.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Apps</span><h3>Amalnama ↗</h3></div></a>
+        <a class="card" href="https://averroessolutions.vercel.app/products/easy-life"><div class="cover"><img src="https://averroessolutions.vercel.app/img/dev-easy-life.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Free Android beta</span><h3>Easy Life ↗</h3></div></a>
+      </div>
+      <div class="cards" data-project-group="websites" aria-label="Websites" hidden>
+        <a class="card" href="https://sunnahstore.vercel.app/"><div class="cover"><img src="https://averroessolutions.vercel.app/img/sunnah-store-live-product.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Personal business website</span><h3>Sunnah Store ↗</h3></div></a>
+        <a class="card" href="#home"><div class="cover"><img src="https://averroessolutions.vercel.app/img/dev-portfolio.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Personal website</span><h3>Yeasin Arafat Portfolio ↗</h3></div></a>
+        <a class="card" href="https://dstrad.vercel.app/"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-project-ds-trad.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Personal business website</span><h3>DS Trad ↗</h3></div></a>
+        <a class="card" href="https://store-app-demo-five.vercel.app/"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-project-store-app-demo.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Storefront demo</span><h3>Store App Demo ↗</h3></div></a>
+      </div>
+      <div class="cards" data-project-group="other" aria-label="Experiments" hidden>
+        <a class="card" href="https://github.com/uowyeasin-cyber/login-interface"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-project-login-interface.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Android experiment</span><h3>Login Interface ↗</h3></div></a>
+        <a class="card" href="https://github.com/uowyeasin-cyber/OnlineFoodOrderingSystem"><div class="cover"><img src="https://averroessolutions.vercel.app/img/dev-food-ordering.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">University project</span><h3>Online Food Ordering System ↗</h3></div></a>
+        <a class="card" href="https://github.com/uowyeasin-cyber/java-spring-boot"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-project-spring-boot-api.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Java experiment</span><h3>Spring Boot API ↗</h3></div></a>
+        <a class="card" href="https://github.com/uowyeasin-cyber/uowyeasin-cyber.github.io"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-project-github-pages.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Hosting &amp; releases</span><h3>GitHub Pages project ↗</h3></div></a>
+        <a class="card" href="https://amalnama-push.vercel.app/"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-project-amalnama-push.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">App infrastructure</span><h3>Amalnama Push ↗</h3></div></a>
+        <a class="card" href="/demo/login.html"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-animated-login.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Experiments</span><h3>Animated login &amp; sign-up ↗</h3></div></a>
+        <a class="card" href="/demo/tictactoe.html"><div class="cover"><img src="https://averroessolutions.vercel.app/img/bn-tic-tac-toe.webp" alt="" loading="lazy"></div>
+          <div class="meta"><span class="mono">Experiments</span><h3>Tic Tac Toe: Unbeatable AI ↗</h3></div></a>
+      </div>
     </div>
     <div class="wrap block tight">
       <div class="sec-head"><div><h2>Work with me</h2><p>Explore my experience or discuss a project.</p></div></div>
@@ -1267,7 +1370,13 @@ $("#exp").innerHTML=EXP.map(([a,b,c,d,l])=>`<div class="row"><span class="mono">
 $("#skills").innerHTML=SKILLS.map(([a,b])=>`<div class="skill"><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join("");
 renderHome();renderWork();renderWorks();iconize();
 $("#repoList").innerHTML=[["Java · Spring Boot","java-spring-boot","A Spring Boot REST API with greeting endpoints, built with Maven."],["Kotlin · Android","login-interface","An Android app in Jetpack Compose with Material 3 theming and Robolectric screenshot tests."],["Java","JavaPractice","Java fundamentals practice."],["C++","ytre","Pattern-printing practice, written and uploaded from Averroes Code.",true],["DSA","DSA","Data structures and algorithms practice.",true]].map(([a,b,c,priv])=>`<div class="row"><span class="mono">${a}</span><div><h3>${b}</h3><p>${c}</p></div>${priv?`<span class="mono">Private repo</span>`:`<a class="mono proof" href="https://github.com/uowyeasin-cyber/${b}" target="_blank" rel="noopener">GitHub ↗</a>`}</div>`).join("");
-$("#homeDev").innerHTML=["Amalnama","AI Agent Front Desk","Averroes Code","Sunnah Store"].map(n=>DEV.find(d=>d.n.startsWith(n))).filter(Boolean).map(d=>`<a class="card dv" href="#code">${d.img?`<div class="cover"><img src="img/${d.img}.webp" alt="${esc(d.n)}" loading="lazy" width="640" height="400"></div>`:""}<div class="meta"><div class="row"><span class="mono">${esc(d.k)}</span></div><h3>${esc(d.n)}</h3><p>${esc(d.p.split(". ")[0])}.</p><div class="chips">${d.tags.slice(0,3).map(x=>`<span class="chip">${esc(x)}</span>`).join("")}</div></div></a>`).join("");
+const projectFilters = document.querySelectorAll("[data-project-filter]");
+projectFilters.forEach(button => button.addEventListener("click", () => {
+  projectFilters.forEach(item => item.setAttribute("aria-pressed",String(item === button)));
+  document.querySelectorAll("[data-project-group]").forEach(group => {
+    group.hidden = group.dataset.projectGroup !== button.dataset.projectFilter;
+  });
+}));
 // Projects with something to see (screenshot, live demo or link) come first; the rest keep their order after them.
 DEV.sort((a,b)=>!!(b.img||b.demo||b.link)-!!(a.img||a.demo||a.link));
 const DEMO_H={"tictactoe":800,"login":600,"campus-islamic-society":760,"campusearn":760,"cloudeats":780,"food-ordering":720};
@@ -1391,10 +1500,14 @@ function applyRoute(){
   if(view!=="project"&&!VIEWS.includes(view))view="home";
   if(view==="project")renderProject(slug);
   document.querySelectorAll("section.view").forEach(s=>s.classList.toggle("on",s.id==="v-"+view));
-  document.querySelectorAll("nav.main a").forEach(a=>a.setAttribute("aria-current",(a.dataset.r===view||(view==="project"&&a.dataset.r==="work"))?"page":"false"));
+  document.querySelectorAll("nav.main a").forEach(a=>a.setAttribute("aria-current",(a.dataset.r===(h==="products"||h==="projects"?h:view)||(view==="project"&&a.dataset.r==="work"))?"page":"false"));
   document.querySelectorAll("video").forEach(v=>{if(!v.closest(".view.on"))v.pause()});
   $("#mainNav").classList.remove("open");$("#menuBtn").setAttribute("aria-expanded","false");
-  window.scrollTo(0,0);
+  if (h === "products" || h === "projects") {
+    document.getElementById(h).scrollIntoView({behavior:"instant"});
+  } else {
+    window.scrollTo(0,0);
+  }
 }
 addEventListener("hashchange",route);route();
 $("#menuBtn").addEventListener("click",()=>{const o=$("#mainNav").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").setAttribute("aria-label",o?"Close menu":"Open menu")});
